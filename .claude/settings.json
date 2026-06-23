@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "novamira-citotrad-namiweb": {
+      "command": "npx",
+      "args": ["-y", "@automattic/mcp-wordpress-remote@latest"],
+      "env": {
+        "WP_API_URL": "https://citotrad.namiwebdesign.com/wp-json/mcp/novamira",
+        "WP_API_USERNAME": "Naminata",
+        "WP_API_PASSWORD": "uYMtWKD0Z4HYndMY39wyaBgT"
+      }
+    }
+  }
+}
